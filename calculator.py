@@ -6,34 +6,7 @@ print("|------------------------------------|\n"
       "|------------------------------------|\n"
       "|                                    |\n"
       "|------------------------------------|\n")
-harf=input("Hangi işlemi yapmak istiyorsunuz? :(+,x,/,-)")
-if harf=='+':
- sayi=int(input("ilk sayıyı girin: "))
- sayi2=int(input("ikinci sayıyı girin: "))
- sonuc=sayi+sayi2
- print(f'{sayi} + {sayi2} = {sonuc} ')
-if harf=='-':
- sayi=int(input("ilk sayıyı girin: "))
- sayi2=int(input("ikinci sayıyı girin: "))
- if sayi>=sayi2:
-  sonuc=sayi-sayi2
-  print(f'{sayi} - {sayi2} = {sonuc}')
- else:
-  sonuc=sayi2-sayi
-  print(f'{sayi2} - {sayi} = {sonuc}')
-if harf=='x':
-  sayi=int(input("ilk sayıyı girin: "))
-  sayi2=int(input("ikinci sayıyı girin: "))
-  sonuc=sayi*sayi2
-  print(f'{sayi} x {sayi2} = {sonuc}')
-if harf=='/':
- sayi=float(input("ilk sayıyı girin: "))
- sayi2=float(input("ikinci sayıyı girin: "))
- sonuc=sayi/sayi2
- print(f'{sayi} / {sayi2} = {sonuc}')
-cevap=input("devam etmek istiyor musunuz? :(e/E,h/H)")
 while True:
- if cevap=='e' or cevap=='E':
   harf=input("Hangi işlemi yapmak istiyorsunuz? :(+,x,/,-)")
   if harf=='+':
    sayi=int(input("ilk sayıyı girin: "))
@@ -60,5 +33,8 @@ while True:
    sonuc=sayi/sayi2
    print(f'{sayi} / {sayi2} = {sonuc}')
   cevap=input("devam etmek istiyor musunuz? :(e/E,h/H)")
- else:
-  break
+  if cevap=='e' or cevap=='E':
+   continue
+  else:
+   print("Hesap makinesi kapatılıyor...")
+   break
